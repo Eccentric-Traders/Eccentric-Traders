@@ -8,6 +8,8 @@
 
 **Automated trading and trader education, built on how markets actually move.**
 
+In association with [**VYLUX TECH**](https://vyluxtech.com)
+
 [![Website](https://img.shields.io/badge/WEBSITE-eccentrictraders.com-d4af37?style=for-the-badge&labelColor=000000)](https://eccentrictraders.com)
 [![Web App](https://img.shields.io/badge/WEB_APP-THE_DISCIPLE-c0c0c0?style=for-the-badge&labelColor=000000)](https://disciple.eccentrictraders.com)
 [![Est.](https://img.shields.io/badge/EST._2025-KAMPALA_UGANDA-d4af37?style=for-the-badge&labelColor=000000)](#contact)
@@ -112,9 +114,9 @@ Source is private. Product details, pricing and terms are available on request.
 
 [![Email](https://img.shields.io/badge/eccentrictraders7@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=d4af37)](mailto:eccentrictraders7@gmail.com)
 [![Phone](https://img.shields.io/badge/+256_741_378713-000000?style=for-the-badge&logo=whatsapp&logoColor=d4af37)](tel:+256741378713)
-[![VYLUX TECH](https://img.shields.io/badge/BUILT_BY-VYLUX_TECH-000000?style=for-the-badge&logoColor=d4af37)](https://vyluxtech.com)
+[![VYLUX TECH](https://img.shields.io/badge/IN_ASSOCIATION_WITH-VYLUX_TECH-d4af37?style=for-the-badge&labelColor=000000)](https://vyluxtech.com)
 
-<sub>Business name: Eccentric Traders. Registered business number and legal details available on request.</sub>
+<sub>Business name: Eccentric Traders. In association with VYLUX TECH — <a href="https://vyluxtech.com">vyluxtech.com</a>.<br />Registered business number and legal details available on request.</sub>
 
 </div>
 
