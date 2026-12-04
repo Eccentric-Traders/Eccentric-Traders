@@ -212,7 +212,7 @@ Source is private. Product details, pricing and terms are available on request.
 
 **Kampala, Uganda** · Est. 2025
 
-[![Email](https://img.shields.io/badge/eccentrictraders7@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=d4af37)](mailto:eccentrictraders7@gmail.com)
+[![Email](https://img.shields.io/badge/eccentrictraderz@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=d4af37)](mailto:eccentrictraderz@gmail.com)
 [![Phone](https://img.shields.io/badge/+256_741_378713-000000?style=for-the-badge&logo=whatsapp&logoColor=d4af37)](tel:+256741378713)
 [![VYLUX TECH](https://img.shields.io/badge/IN_ASSOCIATION_WITH-VYLUX_TECH-d4af37?style=for-the-badge&labelColor=000000)](https://vyluxtech.com)
 
