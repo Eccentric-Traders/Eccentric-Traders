@@ -6,37 +6,37 @@
 
 <i>Embrace the eccentricity of price</i>
 
-**Automated forex trading and trader education — GBP/USD and GBP/JPY, built on how the market actually moves.**
+**Automated forex trading and trader education, built on how the market actually moves.**
 
 In association with [**VYLUX TECH**](https://vyluxtech.com)
 
 [![Website](https://img.shields.io/badge/WEBSITE-eccentrictraders.com-d4af37?style=for-the-badge&labelColor=000000)](https://eccentrictraders.com)
 [![Web App](https://img.shields.io/badge/WEB_APP-THE_DISCIPLE-c0c0c9?style=for-the-badge&labelColor=000000)](https://disciple.eccentrictraders.com)
-[![Pairs](https://img.shields.io/badge/PAIRS-GBPUSD_%C2%B7_GBPJPY-d4af37?style=for-the-badge&labelColor=000000)](#the-pairs-we-trade)
+[![Focus](https://img.shields.io/badge/FOCUS-SPOT_FOREX-d4af37?style=for-the-badge&labelColor=000000)](#forex-only)
 [![Kampala](https://img.shields.io/badge/EST._2025-KAMPALA_UGANDA-c0c0c9?style=for-the-badge&labelColor=000000)](#contact)
 
 </div>
 
 ---
 
-## Forex only. Two pairs. One process.
+## Forex only. One process.
 
-No crypto, no indices, no equities. We trade the pound — **GBP/USD** and **GBP/JPY** — because
-these two pairs carry the volatility, the sessions and the liquidity conditions our methodology
-was built for. Everything else is noise.
+No crypto, no indices, no equities. Spot forex only — the currency pairs that carry the
+volatility, the sessions and the liquidity conditions our methodology was built for.
+Which pairs we trade and teach is part of the programme, not the sales pitch.
 
 | | |
 | :--- | :--- |
-| **Instrument class** | Spot forex only (major + GBP cross) |
-| **Pairs traded** | GBP/USD · GBP/JPY |
+| **Instrument class** | Spot forex only |
+| **Pairs traded** | A fixed, curated list — disclosed to members |
 | **Timeframes** | 4H / 1H for bias → 15m / 5m / 1m for entries |
 | **Sessions** | London · New York · Asian — DST-aware (UK/US local clocks) |
 | **Broker** | MetaTrader 5 (your account, your funds) |
 
 <div align="center">
 
-<img src="assets/gbpusd-h1.svg" alt="GBP/USD H1 chart — structure, support and resistance, key levels and stop" width="49%" />
-<img src="assets/gbpjpy-m15.svg" alt="GBP/JPY M15 chart — confirmation break, 1:3 target, partial at 1:1R" width="49%" />
+<img src="assets/fx-h1.svg" alt="H1 FX chart — structure, support and resistance, key levels and stop" width="49%" />
+<img src="assets/fx-m15.svg" alt="M15 FX chart — confirmation break, 1:3 target, partial at 1:1R" width="49%" />
 
 <sub>Illustrative charts: the levels we mark before a trade exists — Level A (first target), Level B,
 Level C (extension) and the stop. Risk is defined before entry, never after.</sub>
@@ -45,7 +45,7 @@ Level C (extension) and the stop. Risk is defined before entry, never after.</su
 
 ---
 
-## How a GBP trade is actually built
+## How a trade is actually built
 
 <table>
 <tr>
@@ -108,7 +108,7 @@ Take 50% at 1:1R (or at Level A if it arrives first). Level A is the decision ga
 <td width="50%" valign="top">
 
 ### 📈 THE DISCIPLE
-The execution engine. It scans GBP/USD and GBP/JPY around the clock and executes a fixed, rules-based process — so a London breakout or a New York reversal is traded by the same rules at 3am as at 3pm.
+The execution engine. It scans the pair universe around the clock and executes a fixed, rules-based process — so a London breakout or a New York reversal is traded by the same rules at 3am as at 3pm.
 
 - **8-sector pipeline** — multi-factor evaluation across 1m to 4H
 - **Score-to-risk mapping** — confluence sets size (0.25% → 1.00%)
@@ -123,13 +123,13 @@ The execution engine. It scans GBP/USD and GBP/JPY around the clock and executes
 <td width="50%" valign="top">
 
 ### 🎓 ECCENTRIC TRADERS ACADEMY
-*The Anatomy of the Market.* We don't just teach you to trade forex — we teach you what drives the price of the pound.
+*The Anatomy of the Market.* We don't just teach you to trade forex — we teach you what drives price.
 
 - **Market Deconstruction** — raw price action, order flow, liquidity sweeps
 - **Algorithmic Footprints** — how price is delivered to specific levels and times
 - **Session Playbook** — London open, New York overlap, Asian range behaviour
 - **Prop Firm Preparation** — risk rules, session timing, challenge discipline
-- **Daily Briefings** — GBP/USD and GBP/JPY pre-market and post-market reviews
+- **Daily Briefings** — pre-market analysis and post-market reviews
 - **Mentorship & Psychology** — structured reviews, handling drawdowns
 
 <sub>Launching soon — web first, mobile after.</sub>
@@ -145,8 +145,8 @@ The execution engine. It scans GBP/USD and GBP/JPY around the clock and executes
 Ask the system a question in plain English and get an answer built from the same data the bot
 trades from — **not** a separate opinion.
 
-> *"What's the bias on GBP/JPY into the London open?"*
-> *"Where are my key levels on GBP/USD right now?"*
+> *"What's the bias into the London open?"*
+> *"Where are my key levels right now?"*
 > *"How much am I risking today, and have I hit the loss limit?"*
 
 It reads structure, key levels, session windows, open positions and remaining risk budget, then
@@ -165,9 +165,9 @@ controls. Risk management is deterministic code, not a chatbot's opinion.
 
 | Principle | What it means |
 | :--- | :--- |
-| **Rules before trades** | Every position in GBP/USD or GBP/JPY carries a pre-defined stop-loss and target |
+| **Rules before trades** | Every position carries a pre-defined stop-loss and target |
 | **Risk first** | Daily loss limits and max-trade caps are enforced in code, not by willpower |
-| **Forex focus** | Two pairs, mastered — not twenty instruments half-understood |
+| **Forex focus** | A tight, curated pair list — mastered properly, not twenty instruments half-understood |
 | **Honest about risk** | Most retail forex traders lose money. Automation reduces screen time — it does not remove losses |
 | **Verify, don't trust** | Ask for a verifiable track record (Myfxbook or similar), never share broker access, get terms in writing |
 
